@@ -17,7 +17,7 @@ SCOPES = [
 ]
 
 USERS_FILE = 'users.json'
-DRIVE_BACKUP_FOLDER_ID = '1ya-V66-whXiZS88H1EoD8Q8Lk4-Cb-_r'
+DRIVE_BACKUP_FOLDER_ID = '1zjq4SuQOe7JRKn_S8rcXlTzIgdbMPqwD'
 
 MIN_WRITE_INTERVAL = 1.2
 _last_write_ts = 0.0
